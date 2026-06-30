@@ -46,7 +46,7 @@ def show_all():
 def remove_prodcuct(product_id:int = Path(...)):
     for i in products:
         if product_id == i["id"]:
-            products.remove(i)
+            products.pop(products.index(i))
             return{
                 "messege": "Xóa thành công"
             }
